@@ -11,7 +11,7 @@
             --card-bg: #14161d;
             --accent-gold: #f39c12;
             --pure-white: #ffffff;
-            --text-color: #f12f6;
+            --text-color: #f1f2f6;
             --text-muted: #a4b0be;
         }
 
@@ -183,6 +183,7 @@
             background: transparent;
             color: var(--pure-white);
             border: 2px solid rgba(255,255,255,0.2);
+            font-size: 14px;
         }
 
         .btn-secondary:hover {
@@ -215,7 +216,7 @@
             padding: 12px 20px;
             border-radius: 8px;
             font-family: monospace;
-            font-size: 15px;
+            font-size: 14px;
         }
 
         .ca-string {
@@ -241,7 +242,7 @@
 
         .section-header {
             text-align: center;
-            margin-bottom: 60px;
+            margin-bottom: 40px;
         }
 
         .section-header h2 {
@@ -253,27 +254,35 @@
             color: var(--accent-gold);
         }
 
-        .about-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .about-card {
+        .manifesto-box {
             background: var(--card-bg);
             padding: 40px;
             border-radius: 20px;
             border-top: 4px solid var(--accent-gold);
+            max-width: 800px;
+            margin: 0 auto 50px auto;
         }
 
-        .about-card h3 {
-            font-size: 22px;
-            color: var(--pure-white);
+        .manifesto-box h3 {
+            font-size: 20px;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .manifesto-box p {
+            color: var(--text-color);
+            font-size: 16px;
             margin-bottom: 15px;
+            white-space: pre-line;
         }
 
-        .about-card p {
-            color: var(--text-muted);
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
         }
 
         footer {
@@ -305,16 +314,16 @@
             <p class="hero-description">More than just a token. A decentralized movement questioning reality, identity, and power on the Solana blockchain. Join the congregation.</p>
             
             <div class="btn-group">
-                <a href="https://pump.fun" target="_blank" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Buy on Pump.fun</a>
-                <a href="https://dexscreener.com" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-chart-line"></i> Dexscreener</a>
-                <a href="https://t.me/your_telegram" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-telegram"></i> Telegram</a>
-                <a href="https://x.com/your_twitter" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+                <a href="https://jup.ag/?sell=So11111111111111111111111111111111111111112&buy=DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-primary"><i class="fa-solid fa-coins"></i> Buy on Jupiter</a>
+                <a href="https://pump.fun/coin/DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-rocket"></i> Pump.fun</a>
+                <a href="https://t.me/+d9cTajo4c_kyOWFk" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-telegram"></i> Telegram</a>
+                <a href="https://x.com/x_whoisgod" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
             </div>
 
             <div class="ca-section">
                 <div class="ca-title">Contract Address</div>
                 <div class="ca-box">
-                    <span class="ca-string" id="caContract">Coming Soon...</span>
+                    <span class="ca-string" id="caContract">DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump</span>
                     <button class="copy-btn" onclick="copyCA()"><i class="fa-regular fa-copy"></i></button>
                 </div>
             </div>
@@ -327,36 +336,45 @@
     <section class="about" id="about">
         <div class="container">
             <div class="section-header">
-                <h2>Our <span>Manifesto</span></h2>
+                <h2>Our <span>Philosophy</span></h2>
             </div>
-            <div class="about-grid">
-                <div class="about-card">
-                    <h3>The Vision</h3>
-                    <p>WIG is designed to spark curiosity and build a community around the deepest questions of existence, powered by memetic culture on Solana.</p>
-                </div>
-                <div class="about-card">
-                    <h3>100% Safe</h3>
-                    <p>Liquidity burned, authority revoked, and completely community-driven. No team tokens, no games. Just pure decentralized narrative.</p>
-                </div>
+            
+            <div class="manifesto-box">
+                <h3>For Trust and Solidarity</h3>
+                <p>The $WIG token (Who is God?) is a real and honest project. If you place your kind and precious hands in mine, with unity, solidarity, and empathy, we can take $WIG to heights we may not even dare to imagine right now.
+
+                $WIG is more than just a meme coin. $WIG is a movement — a peaceful revolution for all those who have lost money in this ruthless market. In a market full of scams, deception, and exploitation of people’s trust, $WIG was created to stand against all this darkness.
+
+                <strong>#WhoisGod?</strong>
+                He is the one who lives in pure and innocent hearts. In the hearts of honest people. In the hearts of those who are not selfish or greedy. In the hearts of those who live for love, hope, and creation. This is the true philosophy and soul of $WIG.
+
+                Let us grow slowly, steadily, and with strong roots. Let’s build a tree that is mighty, deeply rooted, and lasts forever. You will find the answer deep in your heart.</p>
+            </div>
+
+            <div class="section-header">
+                <h2>Track & <span>Analyze</span></h2>
+            </div>
+            <div class="links-grid">
+                <a href="https://gmgn.ai/sol/token/lbDhMMHp_DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-chart-pie"></i> GMGN.ai Chart</a>
+                <a href="https://birdeye.so/solana/token/DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Birdeye</a>
+                <a href="https://www.geckoterminal.com/solana/pools/Be38Wcsd4xibweaD7ryue2nMG3NtR5GN1NzBF95FbU4W" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-layer-group"></i> GeckoTerminal</a>
+                <a href="https://rugcheck.xyz/tokens/DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-shield-halved"></i> RugCheck (Audit)</a>
+                <a href="https://www.dextools.io/app/solana/pair-explorer/DNCTer6sPdcU8Kh1nTHBZ24vnNuynsspwCNhVcR4pump" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-screwdriver-wrench"></i> DexTools</a>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Who Is God? Movement. All rights reserved.</p>
+            <p>&copy; 2026 Who Is God? Movement. Created with pure love. All rights reserved.</p>
         </div>
     </footer>
 
     <script>
         function copyCA() {
             const caText = document.getElementById('caContract').innerText;
-            if(caText !== "Coming Soon...") {
-                navigator.clipboard.writeText(caText);
-                alert('Contract Address copied!');
-            } else {
-                alert('Contract address will be updated upon launch!');
-            }
+            navigator.clipboard.writeText(caText);
+            alert('Contract Address copied!');
         }
     </script>
 </body>
